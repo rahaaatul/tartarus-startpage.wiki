@@ -1,6 +1,6 @@
 # Chromium Browsers
 
-0. Download zip file from the repo.
+0. Download zip file from the repo & extract it to a folder.
 
 ![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/7ee53455-3e78-4079-ba17-57b3656f088e)
 
