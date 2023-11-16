@@ -1,4 +1,4 @@
-# Chromimum Browsers
+# Chromium Browsers
 
 1. Go to `Settings > Start home, and new tabs > Home button`
 
