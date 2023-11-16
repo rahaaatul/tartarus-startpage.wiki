@@ -1,5 +1,9 @@
 # Chromium Browsers
 
+0. Download zip file from the repo.
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/7ee53455-3e78-4079-ba17-57b3656f088e)
+
 1. Go to `Settings > Start home, and new tabs > Home button`
 
 ![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/132b64b8-da43-45a6-b99e-90337f66c97f)
