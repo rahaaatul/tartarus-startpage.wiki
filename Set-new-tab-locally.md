@@ -1,5 +1,3 @@
-# Chrome based browsers
-
 # Chromium Browsers
 
 0. Download zip file from the repo & extract it to a folder.
