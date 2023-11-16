@@ -1,5 +1,11 @@
 # Chrome based browsers
 
+# Chromium Browsers
+
+0. Download zip file from the repo & extract it to a folder.
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/7ee53455-3e78-4079-ba17-57b3656f088e)
+
 1. Go to your browser's extensions page and click the Developer mode checkbox on the top right.
 
 ![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/a674984b-f799-4f1d-96b9-d524764d3791)
