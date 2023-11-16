@@ -15,3 +15,22 @@
 3. Navigate to your startpage folder and copy the PATH.
 4. Enter the path started with `file:///` and end with `index.html` like this:
 > `file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html`
+
+
+
+# Firefox Browser
+
+1. Go to `Settings > Home > New Windows and Tabs` or copy and paste this in you URL bar `about:preferences#home`
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/21e5cd02-7acc-43dc-ae5a-3323aa1b54b9)
+
+2. Select `Custom URLs...` under `Homepage and new windows`
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/6804af50-0c9f-49ec-878a-2320208f59fb)
+
+3. Navigate to your startpage folder and copy the PATH.
+4. Enter the path started with `file:///` and end with `index.html` like this:
+> `file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html`
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/58767ae0-b68e-4ff2-b926-7ede24095435)
+
