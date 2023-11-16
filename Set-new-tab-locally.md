@@ -41,10 +41,10 @@ try {
 } catch(e){Cu.reportError(e);} // report errors in the Browser Console
 ```
 
-2.1 Copy the location to your extracted startpage directory and replace with `file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html`.
+3. Copy the location to your extracted startpage directory and replace with `file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html`.
 
-3. Go to `C:\Program Files\Mozilla Firefox\defaults\pref\` and create `autoconfig.js`
-4. Paste this in `autoconfig.js`
+4. Go to `C:\Program Files\Mozilla Firefox\defaults\pref\` and create `autoconfig.js`
+5. Paste this in `autoconfig.js`
 
 ```
 //
@@ -53,4 +53,4 @@ pref("general.config.obscure_value", 0);
 pref("general.config.sandbox_enabled", false);
 ```
 
-5. Save and open Firefox. 😉
+6. Save and open Firefox. 😉
