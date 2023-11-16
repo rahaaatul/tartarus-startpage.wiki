@@ -41,7 +41,7 @@ try {
 } catch(e){Cu.reportError(e);} // report errors in the Browser Console
 ```
 
-**Change the location to your startpage directory**
+2.1 Copy the location to your extracted startpage directory and replace with `file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html`.
 
 3. Go to `C:\Program Files\Mozilla Firefox\defaults\pref\` and create `autoconfig.js`
 4. Paste this in `autoconfig.js`
