@@ -1,0 +1,17 @@
+# Chrome based browsers
+
+1. Go to your browser's extensions page and click the Developer mode checkbox on the top right.
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/a674984b-f799-4f1d-96b9-d524764d3791)
+
+
+2. Click the Load unpacked button
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/b5b3b34c-3c6f-461e-afc5-9f07442e3b3c)
+
+
+3. Navigate to the startpage folder and click select folder
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/0a753f65-4d66-409c-8475-a27d2461adbf)
+
+4. You're done
