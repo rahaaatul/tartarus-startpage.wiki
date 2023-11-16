@@ -28,6 +28,7 @@
 
 1. Go to `C:\Program Files\Mozilla Firefox`
 2. Create `mozilla.cfg` and paste it in:
+
 ```
 //
 var {classes:Cc,interfaces:Ci,utils:Cu} = Components;
@@ -41,6 +42,7 @@ try {
 ```
 
 **Change the location to your startpage directory**
+
 3. Go to `C:\Program Files\Mozilla Firefox\defaults\pref\` and create `autoconfig.js`
 4. Paste this in `autoconfig.js`
 
