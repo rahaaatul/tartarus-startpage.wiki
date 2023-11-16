@@ -19,3 +19,36 @@
 ![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/0a753f65-4d66-409c-8475-a27d2461adbf)
 
 4. You're done
+
+# Firefox Browser
+
+0. Download zip file from the repo & extract it to a folder.
+
+![image](https://github.com/rahaaatul/tartarus-startpage/assets/86149861/7ee53455-3e78-4079-ba17-57b3656f088e)
+
+1. Go to `C:\Program Files\Mozilla Firefox`
+2. Create `mozilla.cfg` and paste it in:
+```
+//
+var {classes:Cc,interfaces:Ci,utils:Cu} = Components;
+
+/* set new tab page */
+try {
+  Cu.import("resource:///modules/AboutNewTab.jsm");
+  var newTabURL = "file:///C:/Users/Administrator/Documents/Startpage/tartarus/index.html";
+  AboutNewTab.newTabURL = newTabURL;
+} catch(e){Cu.reportError(e);} // report errors in the Browser Console
+```
+
+**Change the location to your startpage directory**
+3. Go to `C:\Program Files\Mozilla Firefox\defaults\pref\` and create `autoconfig.js`
+4. Paste this in `autoconfig.js`
+
+```
+//
+pref("general.config.filename", "mozilla.cfg");
+pref("general.config.obscure_value", 0);
+pref("general.config.sandbox_enabled", false);
+```
+
+5. Save and open Firefox. 😉
